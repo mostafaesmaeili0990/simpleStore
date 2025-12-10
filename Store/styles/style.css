@@ -1,0 +1,137 @@
+@font-face {
+    font-family: Shabnam;
+    src: url(../fonts/Shabnam-FD.woff2);
+}
+
+* {
+    box-sizing: border-box;
+    font-family: Shabnam;
+    font-size: 12px;
+}
+
+body {
+    background-color: #FAFAFA;
+}
+
+.container {
+    max-width: 800px;
+    height: fit-content;
+    margin: 56px auto 0px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.topSection {
+    display: flex;
+    justify-content: space-between;
+}
+
+.topSection .leftItems,
+.topSection .rightItems {
+    width: fit-content;
+    height: fit-content;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.topSection .leftItems a {
+    color: #88bffd;
+    text-decoration: none;
+}
+
+.topSection .rightItems .subject {
+    font-size: 18px;
+    font-weight: bolder;
+}
+
+.topSection .rightItems .shapeNew svg {
+    width: 16px;
+    height: 16px;
+    color: #1761b7;
+}
+
+.mainSection {
+    max-height: 285px;
+    display: flex;
+    gap: 20px;
+}
+
+.mainSection .item,
+img {
+
+    width: 100%;
+}
+
+.mainSection .item {
+    padding: 10px;
+    width: 100%;
+    height: 285px;
+    border-radius: 1%;
+    background-color: #FFF;
+    box-shadow:1px 1px 4px 0px rgb(189, 189, 189);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.mainSection .item .nameOfproduct {}
+
+.mainSection .item .mainCostAndDiscount {
+    display: flex;
+    gap: 5px;
+}
+
+.mainSection .item .mainCostAndDiscount .discount {
+    padding: 0px 2px;
+    text-align: center;
+    border-radius: 10%;
+    background-color: #e7efff;
+    color: #0959C8;
+}
+
+.mainSection .item .mainCostAndDiscount .mainCost {
+    color: #696969;
+    text-decoration: line-through;
+}
+
+.mainSection .item .starAndDiscountedPrice {
+    height: fit-content;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.mainSection .item .starAndDiscountedPrice .discountedPrice {
+    display: flex;
+    gap: 2px;
+    align-items: center;
+    width: fit-content;
+    height: fit-content;
+    line-height: 1;
+}
+
+.mainSection .item .starAndDiscountedPrice .discountedPrice .numberOfDiscountedPrice {
+    font-size: 15px;
+    font-weight: bolder;
+}
+
+.mainSection .item .starAndDiscountedPrice .star {
+    display: flex;
+    gap: 3px;
+    align-items: center;
+    width: fit-content;
+    height: fit-content;
+}
+
+.mainSection .item .starAndDiscountedPrice .star svg {
+    width: 16px;
+    height: 16px;
+    color: rgb(210, 210, 0);
+}
+
+
+p {
+    display: inline;
+}
